@@ -1,0 +1,28 @@
+{
+  "name": "real-estate-ai-system",
+  "version": "1.0.0",
+  "description": "AI-Driven Real Estate Customer Journey & Predictive Buying Insights",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\" \"npm run ml-service\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "ml-service": "cd ml-service && python app.py",
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install && cd ../ml-service && pip install -r requirements.txt",
+    "build": "cd frontend && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "real-estate",
+    "ai",
+    "machine-learning",
+    "predictive-analytics",
+    "malaysia",
+    "hackathon"
+  ],
+  "author": "Great AI Hackathon Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
